@@ -1,0 +1,26 @@
+section {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+#about{
+    background-color: #ffc6df;
+}
+
+#skills{
+    background-color: #bcf1ed;
+ 
+}
+
+#projects {
+    background-color: #c5d4ff;
+}
+
+#contact {
+    background-color: #fff1bb;
+}
+
