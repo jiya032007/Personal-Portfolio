@@ -24,3 +24,6 @@ section {
     background-color: #fff1bb;
 }
 
+html{
+    scroll-behavior: smooth;
+}
