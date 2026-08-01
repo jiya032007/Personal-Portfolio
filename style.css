@@ -1,3 +1,8 @@
+html {
+    scroll-behavior: smooth;
+    scroll-snap-type: y mandatory;
+}
+
 section {
     height: 100vh;
     display: flex;
@@ -5,15 +10,15 @@ section {
     justify-content: center;
     align-items: center;
     text-align: center;
+    scroll-snap-align: start;
 }
 
-#about{
+#about {
     background-color: #ffc6df;
 }
 
-#skills{
+#skills {
     background-color: #bcf1ed;
- 
 }
 
 #projects {
@@ -24,6 +29,16 @@ section {
     background-color: #fff1bb;
 }
 
-html{
-    scroll-behavior: smooth;
+h1, h2 {
+    opacity: 0;
+}
+
+section.visible h1,
+section.visible h2 {
+    animation: fadeIn 1.5s ease forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
 }
