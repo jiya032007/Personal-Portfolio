@@ -14,19 +14,19 @@ section {
 }
 
 #about {
-    background-color: rgba(255, 198, 223, 0.6);
+    background-color: rgba(255, 198, 223, 0.4);
 }
 
 #skills {
-    background-color: rgba(188, 241, 237, 0.6);
+    background-color: rgba(188, 241, 237, 0.4);
 }
 
 #projects {
-    background-color: rgba(197, 212, 255, 0.6);
+    background-color: rgba(197, 212, 255, 0.4);
 }
 
 #contact {
-    background-color: rgba(255, 241, 187, 0.6);
+    background-color: rgba(255, 241, 187, 0.4);
 }
 
 h1, h2 {
@@ -43,10 +43,10 @@ section.visible h2 {
     to { opacity: 1; transform: translateY(0); }
 }
 
-body {
-    background: linear-gradient(-45deg, #ffc6df, #bcf1ed, #c5d4ff, #fff1bb);
+bbody {
+    background: linear-gradient(-45deg, #ff6b9d, #4ecdc4, #556fb5, #ffd93d);
     background-size: 400% 400%;
-    animation: gradientShift 10s ease infinite;
+    animation: gradientShift 6s ease infinite;
 }
 
 @keyframes gradientShift {
