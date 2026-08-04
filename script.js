@@ -7,3 +7,7 @@ const observer = new IntersectionObserver((entries) => {
     });
 }, { threshold: 0.4 });
 sections.forEach(section => observer.observe(section));
+
+window.onload = function() {
+    window.scrollTo(0, 0);
+};
