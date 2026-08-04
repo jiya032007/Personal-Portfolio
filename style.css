@@ -43,7 +43,7 @@ section.visible h2 {
     to { opacity: 1; transform: translateY(0); }
 }
 
-bbody {
+body {
     background: linear-gradient(-45deg, #ff6b9d, #4ecdc4, #556fb5, #ffd93d);
     background-size: 400% 400%;
     animation: gradientShift 6s ease infinite;
@@ -64,4 +64,25 @@ h1:hover, h2:hover {
     color: #6a4c93;
     transform: scale(1.05);
     transition: transform 0.3s ease, color 0.3s ease;
+}
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 15px;
+    background-color: rgba(255, 255, 255, 0.8);
+    z-index: 10;
+}
+
+nav a {
+    text-decoration: none;
+    color: #f3995e;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #6a4c93;
 }
