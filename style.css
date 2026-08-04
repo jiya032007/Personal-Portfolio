@@ -54,3 +54,14 @@ bbody {
     50% { background-position: 100% 50%; }
     100% { background-position: 100% 50%; }
 }
+p:hover{
+    color: #d6337c;
+    transform : scale(1.05);
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+h1:hover, h2:hover {
+    color: #6a4c93;
+    transform: scale(1.05);
+    transition: transform 0.3s ease, color 0.3s ease;
+}
