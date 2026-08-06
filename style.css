@@ -83,3 +83,8 @@ html {
     scroll-snap-type: y mandatory;
     scroll-padding-top: 0;
 }
+
+::selection {
+    background-color: #eff1b9;
+    color: black;
+}
