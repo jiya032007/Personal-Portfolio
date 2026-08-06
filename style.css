@@ -88,3 +88,6 @@ html {
     background-color: #eff1b9;
     color: black;
 }
+section p {
+    max-width: 700px;
+}
